@@ -1,4 +1,4 @@
-# DEEP-FAKE-SENITAL
+# DEEP-FAKE-SENTINEL
 # DeepFake Sentinel — Detect. Analyse. Verify.
 
 DeepFake Sentinel is an AI-powered digital media forensics platform designed to detect AI-generated images and manipulated videos using deep learning, computer vision, and explainable AI.
