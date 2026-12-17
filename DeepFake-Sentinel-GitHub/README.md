@@ -12,8 +12,8 @@ Multi-model media forensics platform combining **Sentinel-Vision v2** (whole-ima
 
 ### 1. Model Checkpoints (`ml/`)
 Download the two pretrained checkpoint files from the team release link and place them in:
-- `ml/checkpoints/image_detection/clip_vit_b16_v2_best.pt`
-- `ml/checkpoints/face_manipulation/effnetv2_s_ffpp_v2_best.pt`
+- `ml/checkpoints/image_detection/clip_vit_b16_v2_best.pt` - https://drive.google.com/file/d/1uVpJiBGEyGlBdY41KMXSY2SrrEzE922s/view?usp=sharing
+- `ml/checkpoints/face_manipulation/effnetv2_s_ffpp_v2_best.pt` - https://drive.google.com/file/d/1Nu-ZtzGkaMg-JlgSEAu_sXum22E4In5t/view?usp=drive_link
 
 ### 2. Backend (`backend/`)
 ```powershell
